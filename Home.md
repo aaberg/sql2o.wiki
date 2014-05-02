@@ -1,1 +1,5 @@
 Welcome to the sql2o wiki!
+
+## Content
+* [Documentation](http://www.sql2o.org/docs/configuration/)
+* [Roadmap](https://github.com/aaberg/sql2o/wiki/Roadmap)
