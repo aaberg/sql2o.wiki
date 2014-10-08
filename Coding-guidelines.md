@@ -12,5 +12,3 @@
 
 ## When creating a pull request, make sure that...
 * ...you only changed the code you intended to change. If you have added whitespace characters or in any other way changed code that is not a part of your particular fix, the pull request will not get merged. So please check your pull request before submitting. If you see something unrelated that needs to be cleaned up, fix it in a separate pull request. 
-
-Thank you for all contributions. You guys are awesome!
