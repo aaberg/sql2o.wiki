@@ -1,3 +1,5 @@
+These guidelines are written, not only to make the code base more consistent, but also to make it easier for the project collaborators to merge pull requests from the contributors.
+
 ## Whitespaces
 * Use spaces, not tabs.
 * Use 4 spaces to indent.
