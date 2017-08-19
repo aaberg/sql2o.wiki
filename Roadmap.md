@@ -32,7 +32,7 @@ We should also change the performance tests to do proper warm up just before eac
 *  Allow converters to be attached to Quirks, so you can connect to multiple database-types without conflict
 *  Updated website with information on each extension.
 
-###2.0
+###2.0 (Not decided)
 *  new api. See discussion [here](https://github.com/aaberg/sql2o/issues/83)
 *  Deprecate old api.
 *  Remove API deprecated in version 1.5.
