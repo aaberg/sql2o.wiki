@@ -1,7 +1,7 @@
 **Contributing**
-[[ Coding guidelines]]
-[[ Roadmap ]]
+* [[ Coding guidelines]]
+* [[ Roadmap ]]
 
 **Documentation** 
-[[ Batch ]]
-[[ Sql2o on Android]]
+* [[ Batch ]]
+* [[ Sql2o on Android]]
