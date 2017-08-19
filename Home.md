@@ -1,7 +1,5 @@
-Welcome to the sql2o wiki!
+# Welcome
 
-## Content
-* [Documentation](http://www.sql2o.org/docs/configuration/)
-* [Roadmap](https://github.com/aaberg/sql2o/wiki/Roadmap)
-* [Coding guidelines for contributors] (https://github.com/aaberg/sql2o/wiki/Coding-guidelines)
-* [Sql2o on Android](https://github.com/aaberg/sql2o/wiki/Sql2o-on-Android)
+Welcome to the sql2o wiki. This is the primary source for documentation of the sql2o project.
+
+Please refer to the sidebar (on the right) for details on code contribution and how to use sql2o.
