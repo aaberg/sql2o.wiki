@@ -3,5 +3,12 @@
 * [[ Roadmap ]]
 
 **Documentation** 
-* [[ Batch ]]
+* [[ Configuration ]]
+* [[ Fetching data from database ]]
+* [[ Fetching data lazily ]]
+* [[ Column mappings ]]
+* [[ Updates and inserts ]]
+* [[ Transactions ]]
+* [[ Running queries in a batch ]]
+* [[ Integration with Spring Framework]]
 * [[ Sql2o on Android]]
