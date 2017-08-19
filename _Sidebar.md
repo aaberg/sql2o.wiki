@@ -14,5 +14,5 @@
 * [[ Sql2o on Android]]
 
 **Other resources**
-* [Javadoc](http://api.sql2o.org/1.5.4/)
+* [Javadoc](http://javadoc.sql2o.org/)
 * [Sql2o on Stack Overflow](https://stackoverflow.com/questions/tagged/sql2o)
