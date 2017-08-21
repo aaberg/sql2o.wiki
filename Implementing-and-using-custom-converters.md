@@ -27,8 +27,8 @@ Hint: if you have an updated JDBC driver you don't need to do this by hand as ma
         }
     }
 ```
-## Add the Converter implementation to NoQuirks
-One way of enabling your custom `Converter<T>` implementation is to add it to your `NoQuirks` instance upon initialization of Sql2o:
+## Add the Converter implementation to Quirks
+One way of enabling your custom `Converter<T>` implementation is to add it to your `Quirks` instance upon initialization of Sql2o:
 ```java
     final Map<Class, Converter> mappers = new HashMap<>();
     mappers.put(LocalDate.class, new LocalDateConverter());
