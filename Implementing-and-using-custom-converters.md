@@ -1,7 +1,7 @@
 # Why?
 If you need to customize a datatype mapping for some reason, you can create your own Mapper<T> implementation
 
-# Example 1: Java 8 LocalDate to/from java.sql.Date
+# Example: Java 8 LocalDate to/from java.sql.Date
 Hint: if you have an updated JDBC driver you don't need to do this by hand as mapping to `java.time.LocalDate` should work out of the box. 
 
 ## Implementing the org.sql2o.converters.Converter interface
