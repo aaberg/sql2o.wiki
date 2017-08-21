@@ -36,7 +36,7 @@ As Sql2o use the standard Java service loader mechanism, enabling a new Converte
 4. Your custom Converter implementation will used for converting `java.sql.Date` to `java.time.LocalDate` fields
 Note: you may add multiple Converters to the `org.sql2o.converters.ConvertersProvider`-file
 
-## Alternative 2: Enable your custom converter by adding it to a NoQuirks instance at instantiation time
+## Alternative: Enable your custom converter by adding it to a NoQuirks instance at instantiation time
 Example:
 ```java
     final Map<Class, Converter> mappers = new HashMap<>();
