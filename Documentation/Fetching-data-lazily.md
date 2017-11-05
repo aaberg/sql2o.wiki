@@ -1,4 +1,4 @@
-If you need to read a large amount of data, you may run into memory issues using executeAndFetch(). You can use executeAndFetchLazy() to iterate through a result set and ensure you do not run out of memory. 
+If you need to read a large amount of data, you may run into memory issues using `executeAndFetch()`. You can use `executeAndFetchLazy()` to iterate through a ResultSet and ensure you do not run out of memory. 
 
 As an example, let's say you have millions of tasks in your db and you want to read them in batches of 1,000,
 flushing each batch to a file as you go:
@@ -28,4 +28,4 @@ public void readAndFlushAllTasks() {
 }
 ```
 
-**Note:** The ResultSetIterable class is autoClosable, so you can wrap it in a try-with-resource statement. This makes sure that the underlaying ResultSet is closed when you are done.
+**Note:** The `ResultSetIterable` class is `autoClosable`, so you can wrap it in a `try-with-resource` statement. This makes sure that the underlying ResultSet is closed when you are done.
