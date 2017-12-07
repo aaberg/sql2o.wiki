@@ -28,10 +28,29 @@ Hint: if you have an updated JDBC driver you don't need to do this by hand as ma
         }
     }
 ```
+
+## Implement the org.sql2o.converters.ConverterProvider interface
+```java
+    package org.example;
+    
+    import org.sql2o.converters.Converter;
+    import org.sql2o.converters.ConvertersProvider;
+
+    import java.util.Map;
+
+    public class Sql2oConvertersProvider implements ConvertersProvider {
+    
+        @Override
+        public void fill(Map<Class<?>, Converter<?>> mapToFill) {
+            mapToFill.put(LocalDate.class, new LocalDateConverter());
+        }
+    }
+```
+
 ## Recommended mechanism for enabling the converter: use the service loader mechanism 
 As Sql2o use the standard Java service loader mechanism, enabling a new Converter is easy:
-1. In the META-INF/services folder in your classpath (src/main/resources/service for Maven-based projects) add an empty text file called `org.sql2o.converters.ConvertersProvider`
-2. Add the name of your custom converter class to a single line followed by a line-feed. For the example above, we would add: `org.example.LocalDateConverter`
+1. In the META-INF/services folder in your classpath (src/main/resources/META-INF/services for Maven-based projects) add an empty text file called `org.sql2o.converters.ConvertersProvider`
+2. Add the name of your custom converter provider class to a single line followed by a line-feed. For the example above, we would add: `org.example.Sql2oConvertersProvider`
 3. Inititialize Sql2o in a standard manner: `new Sql2o(datasource)` 
 4. Your custom Converter implementation will used for converting `java.sql.Date` to `java.time.LocalDate` fields
 Note: you may add multiple Converters to the `org.sql2o.converters.ConvertersProvider`-file
