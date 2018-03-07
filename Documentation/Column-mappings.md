@@ -28,7 +28,7 @@ public List<Task> getTasksBetweenDates(Date fromDate, Date toDate){
     String sql =
         "SELECT id, description, due_date " +
         "FROM tasks " +
-        "WHERE duedate > :fromDate AND duedate < :toDate";
+        "WHERE due_date > :fromDate AND due_date < :toDate";
 
     try (Connection con = sql2o.open()) {
         return con.createQuery(sql)
