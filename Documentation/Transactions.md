@@ -16,5 +16,4 @@ try (Connection con = sql2o.beginTransaction()) {
 } 
 ```
 
-**Note:** If you don't explisitely call commit() or rollback() on the Connection object, the transaction will automatically be rolled back when exiting
-the try-with-resources block.
+**Note:** If you don't explicitly call commit() or rollback() on the Connection object, the transaction will automatically be rolled back when exiting the try-with-resources block.
