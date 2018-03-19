@@ -9,7 +9,7 @@ These guidelines are written, not only to make the code base more consistent, bu
 * Use US English names for all variables, functions and classes.
 * Don't use underscore for private variables. Example: `myVariable` instead of `_myVariable`.
 
-## Generel stuff
+## General stuff
 * Do not leave unused `import` statements.
 
 ## When creating a pull request, make sure that...
