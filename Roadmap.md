@@ -1,6 +1,6 @@
 # Sql2o roadmap
 
-###1.5
+### 1.5
 * Lots of refactoring for better architecture.
 * New Quirks architectur
 * Autodetect quirks
@@ -14,7 +14,7 @@ A more complete list of issues and improvements, that has already been addressed
 
 We should also change the performance tests to do proper warm up just before each test, and to fetch 100, 500 or maybe 1000 rows in every query. This technically doesn't have to be done before release of 1.5, but should be done quickly after. 
 
-###1.6
+### 1.6
 *  Oracle extension 
    *  Oracle specific converters
    *  Oracle Quirks is moved to this extension
@@ -32,7 +32,7 @@ We should also change the performance tests to do proper warm up just before eac
 *  Allow converters to be attached to Quirks, so you can connect to multiple database-types without conflict
 *  Updated website with information on each extension.
 
-###2.0 (Not decided)
+### 2.0 (Not decided)
 *  new api. See discussion [here](https://github.com/aaberg/sql2o/issues/83)
 *  Deprecate old api.
 *  Remove API deprecated in version 1.5.
