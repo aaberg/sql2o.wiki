@@ -11,7 +11,7 @@ There are multiple ways to create DataSource object. The method shown below is c
 	<property name="password">pass</property>
 </bean>
 <bean id="sql2o" class="org.sql2o.Sql2o">
-	<property name="dataSource" ref="mysqlDS"></property>
+	<constructor-arg ref="mysqlDS"/>
 </bean>
 ```
 In addition, if you will want to use Spring's declarative transactional management, add the following
