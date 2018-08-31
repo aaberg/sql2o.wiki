@@ -1,4 +1,4 @@
-With sql2o updates and inserts are executed with the executeUpdate() method.
+With sql2o updates and inserts are executed with the `executeUpdate()` method.
 
 **Update example:** 
 ``` java
