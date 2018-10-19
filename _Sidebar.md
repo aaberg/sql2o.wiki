@@ -11,6 +11,7 @@
 * [[ Transactions ]]
 * [[ Running queries in a batch ]]
 * [[ Integration with Spring Framework]]
+* [[ Register custom converters ]]
 * [[ Sql2o on Android]]
 
 **Other resources**
