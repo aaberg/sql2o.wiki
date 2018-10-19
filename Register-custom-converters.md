@@ -1,7 +1,7 @@
-# Register automatically using the Java service loader
+## Register automatically using the Java service loader
 See steps and example code at [[Implementing and using custom converters]]. 
 
-# Register at instantiation time
+## Register at instantiation time
 Custom converters should be registered as part of a Quirks implementation which may be provided to the appropriate constructor upon instantiation of the Sql2o type.
 Example:
 ```java
