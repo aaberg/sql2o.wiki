@@ -23,6 +23,12 @@ public void readAndFlushAllTasks() {
                 }
                 batch.add(task);
             }
+
+            if (!batch.isEmpty()) {
+                // also flush to your file the last items
+
+                batch.clear();
+            }
         }
     }
 }
